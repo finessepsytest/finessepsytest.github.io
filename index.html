@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <!-- viewport-fit=cover agar area aman ponsel ikut diperhitungkan -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1E545C">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Finesse BPJS">
+  <meta name="referrer" content="no-referrer-when-downgrade">
+  <meta name="description" content="Personality &amp; Leadership Assessment oleh Finesse Psychological Care bersama Corporate University BPJS Kesehatan: MSDT, Big Five, dan Leadership 360.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>Finesse × BPJS Kesehatan · Personality &amp; Leadership Assessment</title>
+  <!-- =============================================================
+       APP_URL diisi otomatis oleh SETUP-DAN-PUSH.bat dengan URL
+       Web App Apps Script yang aktif, lalu file ini diunggah ke
+       GitHub Pages (repo finessepsytest/finessepsy).
+       Favicon, ikon layar utama ponsel, dan logo sudah tertanam di
+       dalam file ini, jadi cukup unggah file index.html saja.
+       ============================================================= -->
+  <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAACu0lEQVR42sWXW0hUURSGv33Ga2lagxqGGRoGEmWmYiCIFoKZ0QVfrMinLmRQLyZmFATWa8Q8GNFN7aZkDxYRSpJkSmmJOWIyaJqJdLN0ysnm7B7UwRnN65mZ/+2cvTfrX2vttf69BNMg+liBxAkwGoqE4z/hCsMzEVFcbdzRluJq444kFNwM4Q7vJ8NjMYd1ioJVVW3fIYEBRK4MIjhwGb5enrT39vO2q0d7AkIIBGBVVfx8vNket5G0TeuJDgslYImvbd+FiirtCShCoEqJBHYnbuZoegqr9Mun7Gvr6aOyoVnbFIhx4z6enpzL3kVmfIzd+qD5Fz2fv9LS3cuVJ7WYRyzaEZgIu6+3F4bDB0iIigBgeMRCTUsbj5taMfb08W3YbHdGSqkNAUUIrKrKxYNZJERFMGq1creuEcOjGoZ+j9gZtaVJSm0iMHHb9yVvYeuGaDr6+jl1s5zOTwMkREWQk5pEk6mba9V1NqKaleGEN3p/PwqydvCstZ3c4lKiQkMoOXmI2MhwAO48bxjzWAht+4AQAlVVObEzjVedXeQWl5KdnEj+3gx0ylgjfdlh4kV757y9nxMBq6qi9/cjJHAZOZeuciQ9heMZ22zrDR0m8q7fQzpKq5adMDxYz9nbD8mMj7EZ//JziMtV1VTUv7YrUc0J6BSF1u6PhAWt4Pz+PQDUt3dSWFbJwOAPxHjOpZTO0QIpJaOqyumsTDx1OiobmjhTVomUcooWLASzyrEqJTERq0lcF8nTN+8oLH2AmNQXFos5vQdyUpPo/z5I/q1ylPGQq1IbFZ+VwFIfb2Ijw8m7cR/L6N8FX7YFE4hbu4aaFiPNpg+a5HzeBDwUHSW19XMSFqdUQeN7E2bLH+T4G8DlBIbnoOlOrwKnEphuXHIVjIYi4f4I/G9odNV8qMw0ubpiOBXuHs//AVHuHaPTgAKNAAAAAElFTkSuQmCC">
+  <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAGJ0lEQVR42u2baWxUVRTHf/fO0JVKS1MLoaFIgUoLJYCEsmPZlC3IJhBwCTEmGAliTAhExQUiRA1fQCPBGBFawr4LBkrZLPtOgbIJlEJDmRawwHTee37ovMsMFGSZDvNmOF9me2+S3//8z7nnvpcneIJI+2iygQXi+Ozp4nGPFcEC/bRiyGCGfxwGEazgj+sGGSrwD2OToQL/MEZJiIcMpexXxypDDf5+EV6UQKgLIELR/p5hDyg7CoEQAsMw0A0jdASwSXkP2g1eJyqSV+ol0KR+IskJ8dSLq0NkWC3C7HbsNhuXSq/z7aLVOF0u6wpgkxLdMNB0HYCk+Di6pKfSvUUqLZKTiI2Oeui5DR111XmWE0AIgRRCAXRJa8aILu3JTE0hIqyWOq66UtB0HZuUbDlywpoC2KRE03U0w6BtSiPG9c0iMzXFC9CzH9jEvf2LbhjYpEQIQc62XdbrASZ8fExtJgzszeAObRWYYRhIIbBJ6eUAw/1qno8QzFy2jtPFJer/Al4AT8t3SE3hm9GDqR8XqyxugpmfDcNQ54iqPwDg5u07zFq1kZxtu3wC7xcBPOHfyerEZ2+9qT7bpMQmhIK2SekFfNvppKi0jIvXSjl07iJr9hyi2FHm1T8CWgBP+ElD+zGme0d0j6x7gpsOOHahiF2FZ9lbeJ6TRcWUlN9UJeBZRgE/B3jCTxk2gFHdMtF0HenOrukAhODSteus23eYDQeOcuJScbW9w+wJvoSvUQFM+PEDejGqWyYuTVNZN61/6vJVftu0nY0HjnLb6fSC9WyCvoaucQFMm/Zv14oP+3SvyryUGO7fih1lzN2Qx7K/91GpaQiPpa4mYf0igJn55IR4vhwxyLvOgeyt+cxetwnHrQpVDoZhEBMZQVZGc6IjwlmYl6/2BJYTQAiBBKaNGUJUeBhOl4swu52rZTf4etFKthw54TXYtExOYkjH1+iankpi7EvkHilgYV5+lZBWE8C0/siumbRunMzdShfhtezsOnWWyfOXcMVRro5tk5LM+z26kJXR3Mv+e0+ft2YJCPd6XicqknF9s9B0nfBadlbk7+eLhctVbcfH1GZ8/54M7dTugXlfCMGOgkL1vaUEMGt/VLcO1K0dDcD8LTv5bslaVf89MtKYMrw/ibF1vKdA92ve0ZMUXr6KdItpGQGEGz4mMoJh7swuzMtX8JquM2Fgbz7o3c1rBjCnQCEETpeLH1b8iXBvgrCSAFIIdCArozmJsS+xdu8hpi1erbr8jHeH079dKzRdr9rhuR2hhiFgavZKzlwp8emY6zcBDPdSN6prJmeulDBl/tKq1UBKfhw7gh4Zabg0DbvNprq/2TQr7jr5KmcFa/Yc8vmY6xcBzHpNio+jUWICb8+cQ6WmATDzveEPwHtmfdvxU3y/fL3PtrbPRQCzXl9v2Zyf1m/mfMk1ACYO6kOf1i0UvG4YCHfWTxeXMGvVRnKPFNTIBsevAphNrLisnO3HTwHwRpuWjO3ZVcF7Zn3eX1uZs34zd5yVXhuj5xV2X9S/EILcwwVouk79uFimjhykljgTvqT8Bp8vWK5Eep5Zr5km6H4/aWg/YiIj0HRdbX4OnrvAp7/mcMVR/sCV4KAQwMxmx1eb0LNVmoKzScnWYyf5ZF42d5yVAZP1GnGAFIIJA3urmg6z29lRUMjHvyxQ1wICDR58cHPUtHTntGakN2xApaYRZrez/8w/jHfD+3u48asA5qZldPcOGIaBXUoulToYP/cP7lRW+nWu97sAJlzDhHjaN2sMgNOlMXFeNo5bFcodgRzP1APMIahXq3Q16c1YupZjF4oCtuZ96gDT/p3TmgKw+XABi7bvtgz8MwugGwax0VGkN2xAxV0n0xev8du1vIBpgin1XiY6Ipyf1+equzZ6KAnQslESjlsVzN+y03LwPhGgaf1Efs/dgdPlspz9fSJA2b8VLN25V10UtVo80zJok5JVuw9SevMWVo1ncoCm65wsKva6tRVSAtw/D4SsAFYO+SQPGAVbHJ89XbxwwAsBeLLn7ILJ/l4OCCURPFlflMDDlAmF7FfrgGAWoTq2R8IGy9Mkj0qqfNoTgwH+fx1gVUc8SeL+A9r2P1or27QoAAAAAElFTkSuQmCC">
+  <link rel="apple-touch-icon" sizes="192x192" href="data:image/png;base64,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">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Tinggi layar di browser ponsel berubah saat bilah alamat menyusut.
+       100vh selalu dihitung terhadap layar penuh, sehingga bagian bawah
+       iframe ikut terpotong. Urutan di bawah dipakai dari yang paling
+       akurat ke cadangan paling aman:
+         1. --app-h  : hasil pengukuran JavaScript, paling presisi
+         2. 100dvh   : satuan dinamis, didukung browser modern
+         3. 100vh    : cadangan terakhir untuk browser lama            */
+    :root {
+      --app-h: 100vh;
+      --brand: #2A6B7A;
+      --brand-dark: #1E545C;
+      --foam: #D8E8E9;
+      --bg: #F4F8F8;
+      --muted: #5F7276;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      background: var(--bg);
+      overflow: hidden;
+      overscroll-behavior: none;              /* cegah tarik-segarkan di atas iframe */
+      -webkit-text-size-adjust: 100%;
+      font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    }
+
+    .app-frame {
+      position: fixed;
+      inset: 0;
+      height: var(--app-h);
+      height: 100dvh;
+      display: block;
+      background: var(--bg);
+      /* hormati area aman ponsel berponi dan bilah gestur */
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      padding-left: env(safe-area-inset-left, 0px);
+      padding-right: env(safe-area-inset-right, 0px);
+    }
+
+    iframe {
+      display: block;                         /* hilangkan celah bawaan elemen inline */
+      width: 100%;
+      height: 100%;
+      border: 0;
+      background: var(--bg);
+    }
+
+    /* ===== Loader animasi Finesse: bulu digambar, terisi, lalu melayang ===== */
+    .fl-loader{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+      background:radial-gradient(120% 80% at 50% 40%, #FFFFFF 0%, #F3F8F8 55%, #E6F0F0 100%);color:#5F7276;
+      font-family:'Outfit',system-ui,-apple-system,'Segoe UI',sans-serif;transition:opacity .35s ease, visibility .35s}
+    .fl-loader.fl-statis{position:static;min-height:100vh;min-height:100dvh;background:radial-gradient(120% 80% at 50% 40%, #FFFFFF 0%, #F3F8F8 55%, #E6F0F0 100%)}
+    .fl-loader.hide{opacity:0;visibility:hidden;pointer-events:none}
+    .fl-panggung{position:relative;width:132px;height:132px;display:flex;align-items:center;justify-content:center}
+    .fl-riak{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(148,199,199,.55);animation:fl-riak 2.8s ease-out infinite;opacity:0}
+    .fl-riak.r2{animation-delay:1.4s}
+    .fl-latar{position:absolute;inset:18px;border-radius:50%;background:radial-gradient(circle, rgba(216,232,233,.9), rgba(216,232,233,0) 70%)}
+    .fl-mark{position:relative;width:86px;height:auto;overflow:visible;transform-origin:30% 90%;animation:fl-melayang 3.2s ease-in-out infinite}
+    .fl-bulu{fill:#2A6B7A;fill-opacity:0;stroke:#2A6B7A;stroke-width:4;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;
+      animation:fl-gambar 2.8s cubic-bezier(.65,0,.35,1) infinite}
+    .fl-b2{fill:#1E545C;stroke:#1E545C;animation-delay:.22s}
+    .fl-kata{display:flex;gap:1px;font-weight:700;font-size:30px;letter-spacing:-.01em;color:#2A6B7A;line-height:1}
+    .fl-kata span{display:inline-block;opacity:0;transform:translateY(10px);animation:fl-huruf .55s cubic-bezier(.2,.8,.2,1) forwards;
+      animation-delay:calc(var(--i) * 70ms + 250ms)}
+    .fl-sub{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#93A5A8;margin-top:-8px;opacity:0;
+      animation:fl-muncul .6s ease forwards .9s}
+    .fl-jalur{width:150px;height:3px;border-radius:999px;background:#D8E8E9;overflow:hidden;opacity:0;animation:fl-muncul .6s ease forwards 1s}
+    .fl-jalur span{display:block;width:40%;height:100%;border-radius:999px;background:linear-gradient(90deg,#94C7C7,#2A6B7A);animation:fl-geser 1.3s ease-in-out infinite}
+    .fl-pesan{min-height:22px;font-size:13.5px;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:#5F7276;text-align:center;
+      max-width:320px;padding:0 20px;line-height:1.6;transition:opacity .3s ease}
+    .fl-pesan a{color:#2A6B7A;font-weight:600}
+    @keyframes fl-gambar{
+      0%{stroke-dashoffset:1;fill-opacity:0;opacity:1}
+      38%{stroke-dashoffset:0;fill-opacity:0}
+      55%{stroke-dashoffset:0;fill-opacity:1}
+      86%{fill-opacity:1;opacity:1}
+      100%{stroke-dashoffset:0;fill-opacity:1;opacity:0}}
+    @keyframes fl-melayang{0%,100%{transform:translateY(4px) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+    @keyframes fl-riak{0%{transform:scale(.55);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+    @keyframes fl-huruf{to{opacity:1;transform:none}}
+    @keyframes fl-muncul{to{opacity:1}}
+    @keyframes fl-geser{0%{margin-left:-40%}100%{margin-left:100%}}
+    /* versi ringkas di dalam halaman */
+    .fl-mini{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:52px 18px;color:#5F7276}
+    .fl-mini .fl-panggung{width:84px;height:84px}
+    .fl-mini .fl-latar{inset:10px}
+    .fl-mini .fl-mark{width:46px}
+    .fl-mini .fl-teks{font-size:13.2px}
+    @media (prefers-reduced-motion:reduce){
+      .fl-bulu{animation:none;fill-opacity:1;stroke-dashoffset:0}
+      .fl-mark,.fl-riak,.fl-jalur span{animation:none}
+      .fl-riak{display:none}
+      .fl-kata span,.fl-sub,.fl-jalur{animation:none;opacity:1;transform:none}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="fl-loader" id="loader" role="status" aria-live="polite">
+    <div class="fl-panggung"><span class="fl-riak"></span><span class="fl-riak r2"></span><span class="fl-latar"></span><svg class="fl-mark" viewBox="160 145 185 215" aria-hidden="true"><path class="fl-bulu fl-b1" pathLength="1" d="M183.0,320.5C198.3,295.4 220.6,273.9 245.8,259.9C257.7,253.2 267.4,244.0 271.7,235.3C274.6,229.6 278.0,215.6 276.8,214.5C276.6,214.2 272.5,215.3 267.8,216.9C216.2,234.4 178.5,278.8 170.5,332.0C168.0,348.0 168.4,348.6 173.9,337.4C176.5,332.0 180.6,324.4 183.0,320.5Z"/><path class="fl-bulu fl-b2" pathLength="1" d="M197.9,245.5C222.4,217.0 263.3,194.7 300.5,189.5C316.9,187.2 328.9,175.8 330.7,160.7L331.3,155.7L315.4,156.3C276.3,157.7 242.0,173.0 215.9,200.8C199.4,218.3 184.8,245.3 180.5,266.0C179.9,269.1 180.4,268.6 185.2,261.8C188.1,257.6 193.8,250.2 197.9,245.5Z"/></svg></div>
+    <div class="fl-kata" aria-label="Finesse"><span style="--i:0">F</span><span style="--i:1">i</span><span style="--i:2">n</span><span style="--i:3">e</span><span style="--i:4">s</span><span style="--i:5">s</span><span style="--i:6">e</span></div>
+    <div class="fl-sub">× BPJS Kesehatan</div>
+    <div class="fl-jalur"><span></span></div>
+    <div class="fl-pesan" id="fl-pesan">Menyiapkan asesmen Anda…</div>
+  </div>
+
+  <div class="app-frame">
+    <!-- src diisi otomatis dari APP_URL di bawah -->
+    <iframe
+      id="app"
+      title="Finesse × BPJS Kesehatan"
+      allow="clipboard-write; fullscreen"
+      allowfullscreen></iframe>
+  </div>
+
+  <script>
+    /* ===== PENGATURAN: cukup ganti URL di bawah ini ===== */
+    var APP_URL = 'https://script.google.com/macros/s/AKfycbxOzwsmnAfnCSeP5Xm8j1848qg80KCIYQVrrNSa07m-gSOjmyuPTmduIVL5_Dwi4E5HUg/exec';
+    /* ==================================================== */
+
+    (function () {
+      var root = document.documentElement;
+
+      /* Ukur tinggi tampak yang sebenarnya. visualViewport mengikuti
+         penyusutan bilah alamat secara langsung, jadi dipakai lebih dulu. */
+      function ukur() {
+        var h = (window.visualViewport && window.visualViewport.height) || window.innerHeight;
+        root.style.setProperty('--app-h', h + 'px');
+      }
+
+      ukur();
+      window.addEventListener('resize', ukur);
+      window.addEventListener('orientationchange', function () { setTimeout(ukur, 250); });
+      if (window.visualViewport) {
+        window.visualViewport.addEventListener('resize', ukur);
+        window.visualViewport.addEventListener('scroll', ukur);
+      }
+
+      /* Sembunyikan loader setelah iframe siap, dengan batas waktu
+         supaya tidak menggantung bila pemuatan lambat. */
+      var frame = document.getElementById('app');
+      var loader = document.getElementById('loader');
+      var selesai = false;
+
+      /* Pesan bergantian agar penantian terasa hidup */
+      var pesan = document.getElementById('fl-pesan');
+      var daftarPesan = ['Menyiapkan asesmen Anda…', 'Memuat Personality & Leadership Assessment…',
+        'Sebentar lagi siap…'];
+      var urutan = 0;
+      var putar = setInterval(function () {
+        urutan = (urutan + 1) % daftarPesan.length;
+        pesan.style.opacity = 0;
+        setTimeout(function () { pesan.textContent = daftarPesan[urutan]; pesan.style.opacity = 1; }, 300);
+      }, 2600);
+      function tampilPesan(html) { clearInterval(putar); pesan.style.opacity = 1; pesan.innerHTML = html; }
+
+      /* Pengaman bila URL belum diganti, supaya tidak tampil halaman error Google */
+      if (!/^https:\/\/script\.google\.com\/.+\/exec/.test(APP_URL) || APP_URL.indexOf('ISI_ID_DEPLOYMENT') >= 0 || APP_URL.indexOf('__APP') >= 0) {
+        document.querySelector('.fl-jalur').style.display = 'none';
+        tampilPesan(
+          '<b>URL aplikasi belum diisi.</b><br>Buka file index.html, cari baris ' +
+          '<code>APP_URL</code>, lalu tempel URL Web App Apps Script yang berakhiran <code>/exec</code>.');
+        return;
+      }
+      /* Alamat halaman ini (domain GitHub/kustom) dikirim ke aplikasi agar
+         pesan undangan penilai memakai link ini, bukan link Apps Script. */
+      var asal = location.href.split('#')[0].split('?')[0];
+      frame.src = APP_URL + '?asal=' + encodeURIComponent(asal);
+
+      function tutupLoader() {
+        if (selesai) return;
+        selesai = true;
+        clearInterval(putar);
+        setTimeout(function () {
+          loader.classList.add('hide');
+          setTimeout(function () { loader.style.display = 'none'; }, 400);
+        }, 350);
+      }
+
+      frame.addEventListener('load', tutupLoader);
+      setTimeout(tutupLoader, 12000);
+
+      /* Peserta tidak perlu akun Google (web app diakses Anyone), jadi
+         pesan bantuan cukup mengarahkan ke koneksi dan tautan langsung. */
+      setTimeout(function () {
+        if (selesai) return;
+        tampilPesan('Masih memuat. Bila tidak terbuka juga, periksa koneksi internet Anda, ' +
+          'lalu buka <a href="' + frame.src + '" target="_blank" rel="noopener">aplikasinya langsung</a>.');
+      }, 8000);
+    })();
+  </script>
+
+</body>
+</html>
