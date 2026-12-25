@@ -201,7 +201,9 @@
       /* Alamat halaman ini (domain GitHub/kustom) dikirim ke aplikasi agar
          pesan undangan penilai memakai link ini, bukan link Apps Script. */
       var asal = location.href.split('#')[0].split('?')[0];
-      frame.src = APP_URL + '?asal=' + encodeURIComponent(asal);
+      // Kode undangan penilai dari tautan (?kode=XXXX-XXXX) diteruskan ke aplikasi
+      var kodeUnd = (location.search.match(/[?&]kode=([A-Za-z0-9-]{4,12})/) || [])[1] || '';
+      frame.src = APP_URL + '?asal=' + encodeURIComponent(asal) + (kodeUnd ? '&kode=' + encodeURIComponent(kodeUnd) : '');
 
       function tutupLoader() {
         if (selesai) return;
